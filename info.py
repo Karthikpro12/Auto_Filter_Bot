@@ -78,7 +78,7 @@ PREMIUM_USER = [int(user) if id_pattern.search(user) else user for user in envir
 # Social & Community Links
 GRP_LNK = environ.get('GRP_LNK', 'https://t.me/+WUC5Ah85GDszOGZl')
 OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/Bsirbrvro')
-UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+WUC5Ah85GDszOGZl')
+UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/MG_movie')
 
 
 # ==============================================================================
@@ -102,7 +102,7 @@ if not MULTIPLE_DB:
 # 4. BOT MEDIA & UI ASSETS
 # ==============================================================================
 # UI Banner & Poster Images
-PICS_URL = (environ.get('PICS_URL', 'https://api.aniwallpaper.workers.dev/random?type=girl')).split()
+PICS_URL = (environ.get('PICS_URL', 'https://i.ibb.co/4wp38YBx/photo-2025-03-02-02-51-02-7586278740120829960.jpg https://i.ibb.co/60HmSZwf/photo-2025-03-02-02-51-02-7586278757300699176.jpg https://i.ibb.co/4ZhHcwd2/photo-2025-03-02-02-51-02-7586278778775535640.jpg https://i.ibb.co/hx1Zjk54/photo-2025-03-02-02-51-03-7586278808840306704.jpg https://i.ibb.co/qMnpSHC7/photo-2025-03-02-02-51-03-7586278843200045072.jpg https://i.ibb.co/sdNWC1my/photo-2025-03-02-02-53-09-7586278864674881552.jpg https://i.ibb.co/93WW20tg/photo-2025-03-02-02-51-02-7586278886149718032.jpg https://i.ibb.co/WNkmFNDf/photo-2025-03-02-02-53-09-7586278920509456404.jpg')).split()
 PICS = (environ.get('PICS', 'https://graph.org/file/56b5deb73f3b132e2bb73.jpg https://graph.org/file/5303692652d91d52180c2.jpg https://graph.org/file/425b6f46efc7c6d64105f.jpg https://graph.org/file/876867e761c6c7a29855b.jpg')).split()
 NOR_IMG = environ.get("NOR_IMG", "https://graph.org/file/e20b5fdaf217252964202.jpg")
 MELCOW_PHOTO = environ.get("MELCOW_PHOTO", "https://graph.org/file/56b5deb73f3b132e2bb73.jpg")
